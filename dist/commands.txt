@@ -1,0 +1,7 @@
+open chrome
+list
+good morning
+search salman khan
+about salman khan
+open youtube
+stop
